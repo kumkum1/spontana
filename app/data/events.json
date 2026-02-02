@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "image": "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+    "category": "Music",
+    "title": "Sunset Beach Rave",
+    "date": "May 30",
+    "time": "7:00 PM",
+    "location": "Woodbine Beach, Toronto",
+    "attendingCount": 45,
+    "description": "Join us for an unforgettable evening of music and dancing at the beautiful Woodbine Beach. Experience the perfect sunset vibes with top DJs and a vibrant atmosphere.\n\nWhat to bring:\n• Beach towel or blanket\n• Water bottle\n• Good vibes!",
+    "gallery": [
+      "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+      "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+      "https://images.unsplash.com/photo-1501612780327-45045538702b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+    ]
+  },
+  {
+    "id": "2",
+    "image": "https://images.unsplash.com/photo-1504384764586-bb4cdc1707b0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+    "category": "Technology",
+    "title": "AI Hackathon Toronto",
+    "date": "June 15",
+    "time": "9:00 AM",
+    "location": "MaRS Discovery District",
+    "attendingCount": 120,
+    "description": "A 24-hour hackathon focused on artificial intelligence and machine learning. Work with industry experts, learn new skills, and build innovative solutions.\n\nWhat to expect:\n• Mentorship from AI professionals\n• Workshops on latest AI technologies\n• Prizes for winning teams\n• Networking opportunities",
+    "gallery": [
+      "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+      "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+    ]
+  },
+  {
+    "id": "3",
+    "image": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+    "category": "Food & Drink",
+    "title": "Summer Food Festival",
+    "date": "June 20",
+    "time": "12:00 PM",
+    "location": "Harbourfront Centre",
+    "attendingCount": 200,
+    "description": "Celebrate summer with Toronto's finest food vendors, craft breweries, and live entertainment. Sample delicious dishes from around the world while enjoying the waterfront views.\n\nHighlights:\n• 50+ food vendors\n• Live cooking demonstrations\n• Craft beer garden\n• Family-friendly activities",
+    "gallery": [
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+      "https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+      "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+    ]
+  },
+  {
+    "id": "4",
+    "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+    "category": "Sports",
+    "title": "Toronto Marathon 2024",
+    "date": "July 7",
+    "time": "6:00 AM",
+    "location": "Nathan Phillips Square",
+    "attendingCount": 5000,
+    "description": "Join thousands of runners in Toronto's premier marathon event. Choose from full marathon, half marathon, or 10K routes through the city's most scenic neighborhoods.\n\nEvent details:\n• Multiple race categories\n• Professional timing\n• Aid stations every 2km\n• Post-race celebration\n• Finisher medals",
+    "gallery": [
+      "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+      "https://images.unsplash.com/photo-1571008887538-b36bb32f4571?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+      "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+    ]
+  },
+  {
+    "id": "5",
+    "image": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+    "category": "Art",
+    "title": "Contemporary Art Exhibition",
+    "date": "July 15",
+    "time": "10:00 AM",
+    "location": "Art Gallery of Ontario",
+    "attendingCount": 85,
+    "description": "Experience a curated collection of contemporary artworks from emerging and established artists. The exhibition explores themes of identity, technology, and social change.\n\nExhibition features:\n• Interactive installations\n• Artist talks and workshops\n• Guided tours available\n• Special evening viewings",
+    "gallery": [
+      "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+      "https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+      "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+    ]
+  }
+]
